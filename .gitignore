@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+analysis_history.json
+app_backup.py
+app_before_login.py
+test_mysql.py
