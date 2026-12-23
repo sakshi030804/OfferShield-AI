@@ -5,3 +5,4 @@ joblib
 bcrypt
 mysql-connector-python
 reportlab
+scikit-learn

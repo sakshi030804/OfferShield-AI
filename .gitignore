@@ -6,3 +6,6 @@ analysis_history.json
 app_backup.py
 app_before_login.py
 test_mysql.py
+.streamlit/secrets.toml
+app_before_redesign.py
+__pycache__
